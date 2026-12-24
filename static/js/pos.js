@@ -1,0 +1,1 @@
+function openPOS(){openSystem("stock","till")}

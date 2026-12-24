@@ -1,0 +1,2 @@
+function renderCard(){bizCard.innerHTML=`<div class="card" style="background:linear-gradient(135deg,#0f2a43,#134e4a);color:#fff"><h2 style="color:#fff">${bcName.value}</h2><p style="color:#fff">${bcTitle.value}<br>${bcCompany.value}<br>${bcPhone.value}</p></div>`}
+document.addEventListener("DOMContentLoaded",()=>{if(document.getElementById("bizCard"))renderCard()});

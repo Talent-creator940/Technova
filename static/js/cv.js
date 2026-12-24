@@ -1,0 +1,2 @@
+function previewCV(){cvPreview.innerHTML=`<div class="card"><h2>${cvName.value}</h2><b>${cvJob.value}</b><p>${cvSkills.value}</p><p>Professional layout, clear headings, ready to send to employers.</p></div>`}
+document.addEventListener("DOMContentLoaded",()=>{if(document.getElementById("cvPreview"))previewCV()});

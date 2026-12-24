@@ -1,0 +1,1 @@
+function genMarketing(){mkOut.innerHTML=`<span class="badge">${mkBiz.value}</span><h2>${mkOffer.value}</h2><p>Visit us in Harare or order on WhatsApp today. Quality service, clear prices, fast response.</p><button class="btn gold" onclick="wa('Hello Tinashe, I want marketing support $40/month')">Start Marketing $40/mo</button>`}
