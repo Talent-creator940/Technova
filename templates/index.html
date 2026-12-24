@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TALENTC ENTERPRISE | Websites, POS, School Systems - Harare</title>
+<meta name="description" content="TALENTC ENTERPRISE Harare. Websites $120, Stock POS $300, School System $350, Online Shop $200. Tinashe Chabwinja +263777647498">
+<link rel="stylesheet" href="/static/css/style.css"><link rel="stylesheet" href="/static/css/premium.css"></head><body>
+<div id="progress"></div>
+<header><div class="logo">TALENTC <span>ENTERPRISE</span><small>WEBSITES • POS • SCHOOL SYSTEMS</small></div>
+<nav class="topNav"><a onclick="showPage('home')">Home</a><a onclick="showPage('shop')">Shop</a><a onclick="showPage('catalog')">Examples</a><a onclick="showPage('demos')">Systems</a><a onclick="showPage('articles')">Blog</a><a onclick="showPage('newsPage')">News</a><a onclick="showPage('cvMaker')">CV</a><a onclick="showPage('marketing')">Marketing</a><a onclick="showPage('cardMaker')">Card</a></nav>
+<button class="cartBtn" onclick="toggleCart(true)">Cart (<span id="cartCount">0</span>) $<span id="cartTotalTop">0</span></button></header>
+<main>
+<section id="home" class="page active">
+<div class="hero-badge">Full Examples + School System + Stock POS - Try Live</div>
+<div class="hero"><div><p class="label">HARARE, ZIMBABWE</p><h1>Websites and systems that <span>bring customers.</span></h1>
+<p>We build for salons, schools, shops, barbers, restaurants and growing businesses. Prices clear, WhatsApp ordering, Google visibility.</p>
+<p><b>Website $120 | Online Shop $200 | Stock POS $300 | School System $350</b></p>
+<button class="btn navy" onclick="showPage('shop')">View Prices</button><button class="btn primary" onclick="showPage('catalog')">See Examples</button>
+<div class="stats"><div class="stat"><b>6+</b><br>Full Websites</div><div class="stat"><b>2</b><br>Full Systems</div><div class="stat"><b>5</b><br>Pages Each</div><div class="stat"><b>2-7</b><br>Days Delivery</div></div></div>
+<div class="profile"><div class="avatar">T</div><h2>Tinashe Chabwinja</h2><p>Founder, TALENTC ENTERPRISE<br>Harare, Zimbabwe</p>
+<span class="badge">Websites</span><span class="badge">POS</span><span class="badge">School Systems</span><span class="badge">Support</span>
+<p>+263 777 647 498<br>Deposit 50%, balance when live</p><button class="btn gold" onclick="wa('Hello Tinashe, I want a quote for my business')">WhatsApp for Quote</button></div></div>
+<div class="marqueeWrap"><div class="marquee" id="marquee"></div></div>
+<div class="card"><h3>This Week: Business Website $120 + Free .co.zw Domain</h3><p>Domain registered in your name. Only 5 slots.</p><button class="btn gold" onclick="showPage('newsPage')">View Offers</button><div id="newsPreview" class="grid"></div></div>
+<h2>Best Sellers</h2><div class="grid" id="homeGrid"></div>
+
+<section class="card" style="border:2px solid #00a884;margin-top:22px">
+<p class="label">FREE DEMO IN 24 HOURS</p><h2>See your business website before you pay</h2>
+<p>We prepare a sample with your business name, photos and prices. You approve it first.</p>
+<div class="grid"><div>
+<input id="demoName" placeholder="Your name"><input id="demoBiz" placeholder="Business name e.g. Chipo Salon">
+<input id="demoPhone" placeholder="WhatsApp number">
+<select id="demoType"><option>Salon</option><option>School</option><option>Shop / POS</option><option>Barber</option><option>Restaurant</option><option>Church</option><option>Clinic</option><option>Other Business</option></select>
+<button class="btn primary" style="width:100%" onclick="sendDemo()">Get My FREE Demo →</button>
+<p><small>No payment for demo. Reply within working hours.</small></p></div>
+<div><img class="cover" style="height:260px" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Salon website example">
+<p><b>Example:</b> Salon prices, gallery and WhatsApp booking in one place.</p></div></div></section>
+
+<section class="card" style="margin-top:18px">
+<p class="label">QUOTE CALCULATOR</p><h2>Build your package</h2>
+<div class="grid"><div><label>Business type</label>
+<select id="qType" onchange="calcQuote()"><option value="120">Business Website - $120</option><option value="200">Online Shop - $200</option><option value="300">Stock + POS - $300</option><option value="350">School System - $350</option><option value="150">School Website - $150</option></select>
+<label><input type="checkbox" id="qBook" style="width:auto" onchange="calcQuote()"> Online Booking +$40</label><br>
+<label><input type="checkbox" id="qPay" style="width:auto" onchange="calcQuote()"> EcoCash / Card Payments +$80</label><br>
+<label><input type="checkbox" id="qChat" style="width:auto" onchange="calcQuote()"> Customer Help Chat +$80</label><br>
+<label><input type="checkbox" id="qGoogle" style="width:auto" onchange="calcQuote()"> Google Profile Setup +$40</label><br>
+<label><input type="checkbox" id="qLogo" style="width:auto" onchange="calcQuote()"> Logo + Business Card +$35</label></div>
+<div style="text-align:center"><p>Total Price</p><p class="price" id="qTotal" style="font-size:44px">$120</p>
+<p>Deposit today: <b id="qDeposit">$60</b></p><p>Balance when live: <b id="qBalance">$60</b></p>
+<p>Free .co.zw domain included this week</p>
+<button class="btn gold" style="width:100%" onclick="sendQuote()">Send My Quote on WhatsApp →</button></div></div></section>
+
+<section class="card" style="margin-top:18px">
+<p class="label">PAY IN 2 PARTS</p><h2>Deposit calculator</h2>
+<select id="dPackage" onchange="calcDeposit()"><option value="120">Business Website $120</option><option value="200">Online Shop $200</option><option value="300">Stock + POS $300</option><option value="350">School System $350</option></select>
+<div class="grid" style="text-align:center">
+<div class="stat"><b id="dToday">$60</b><br>Pay today to start</div>
+<div class="stat"><b id="dLater">$60</b><br>Pay when live</div>
+<div class="stat"><b>2-7 days</b><br>Delivery + training</div></div>
+<button class="btn primary" onclick="sendDeposit()">Start With Deposit →</button></section>
+
+<div id="talentcAI"></div><div id="reviewsFaq"></div>
+</section>
+<section id="shop" class="page"><h2>Shop & Prices</h2><input placeholder="Search website, POS, school..." oninput="filterShop(this.value)"><div class="shopBar" id="shopFilters"></div><div class="grid" id="shopGrid"></div></section>
+<section id="catalog" class="page"><p class="label">EXAMPLES</p><h2>Example Websites & Systems</h2><input placeholder="Search salon, school, barber, stock..." oninput="filterCards(this.value)"><div class="grid" id="catalogGrid"></div></section>
+<section id="demos" class="page"><h2>Live Systems</h2><div class="grid">
+<div class="card"><h3>School Management System</h3><p>Students, fees, marks, parent messages</p><button class="btn primary" onclick="openSystem('school','dashboard')">Open School System</button></div>
+<div class="card"><h3>Stock Management + POS</h3><p>Till, stock, reports, low stock alerts</p><button class="btn primary" onclick="openSystem('stock','dashboard')">Open Stock POS</button></div>
+<div class="card"><h3>Database</h3><p>Customers, students, stock records</p><button class="btn primary" onclick="openDatabase('customers')">Open Database</button></div>
+<div class="card"><h3>Security Check</h3><p>Password strength and business audit</p><button class="btn primary" onclick="openCyber('password')">Check Password</button></div>
+<div class="card"><h3>Payments</h3><p>EcoCash, Paynow, bank, card</p><button class="btn primary" onclick="openPayment()">Try Payment</button></div>
+<div class="card"><h3>Customer Help</h3><p>Prices, examples, ordering help</p><button class="btn primary" onclick="toggleBot()">Ask for Help</button></div></div></section>
+<section id="articles" class="page"><p class="label">TALENTC BLOG</p><h2>Business Advice for Zimbabwe</h2><div id="articleList"></div></section>
+<section id="newsPage" class="page"><h2>News & Offers</h2><div id="newsList"></div></section>
+<section id="cvMaker" class="page"><h2>Professional CV $10</h2><div class="grid"><div class="card"><input id="cvName" value="Tinashe Chabwinja" oninput="previewCV()"><input id="cvJob" value="IT Consultant" oninput="previewCV()"><input id="cvSkills" value="Websites, POS, School Systems, Support" oninput="previewCV()"><button class="btn gold" onclick="wa('Hello Tinashe, I want a professional CV $10')">Order CV</button></div><div id="cvPreview"></div></div></section>
+<section id="marketing" class="page"><h2>Marketing Studio</h2><div class="grid"><div class="card"><select id="mkBiz"><option>Salon</option><option>School</option><option>Shop</option><option>Restaurant</option></select><input id="mkOffer" value="20% OFF This Week"><button class="btn primary" onclick="genMarketing()">Create Post</button></div><div id="mkOut" class="card">Your post will appear here</div></div></section>
+<section id="cardMaker" class="page"><h2>Business Card</h2><div class="grid"><div class="card"><input id="bcName" value="Tinashe Chabwinja" oninput="renderCard()"><input id="bcTitle" value="Founder" oninput="renderCard()"><input id="bcCompany" value="TALENTC ENTERPRISE" oninput="renderCard()"><input id="bcPhone" value="+263 777 647 498" oninput="renderCard()"></div><div id="bizCard"></div></div></section>
+</main>
+<footer><b>TALENTC ENTERPRISE</b><br>Tinashe Chabwinja, Harare, Zimbabwe<br>+263 777 647 498</footer>
+<div id="exampleWindow"></div>
+<div id="cartDrawer"><button class="btn" onclick="toggleCart(false)">✕ Close</button><h2>Your Cart</h2><div id="cartItems"></div><p class="price" id="cartTotal">Total $0</p><button class="btn primary" style="width:100%" onclick="checkoutWA()">Checkout on WhatsApp</button></div>
+<button id="botBtn" onclick="toggleBot()">💬</button>
+<div id="botBox"><div class="botHead"><b>TALENTC Help</b><button onclick="toggleBot()">✕</button></div><div id="botChat"></div>
+<div style="display:flex;gap:8px;padding:10px"><input id="botInput" placeholder="Ask prices, POS, school..." onkeydown="if(event.key==='Enter')botReply()"><button class="btn primary" onclick="botReply()">Send</button></div></div>
+<a class="waFloat" href="https://wa.me/263777647498">💬</a>
+<div class="tcOverlay" id="tcOverlay"><div class="tcPop"><button class="btn" onclick="closePop()">✕</button><div id="tcPopBody"></div></div></div>
+<script src="/static/js/main.js"></script><script src="/static/js/shop.js"></script><script src="/static/js/examples.js"></script><script src="/static/js/pos.js"></script><script src="/static/js/database.js"></script><script src="/static/js/cyber.js"></script><script src="/static/js/payment.js"></script><script src="/static/js/cv.js"></script><script src="/static/js/cardmaker.js"></script><script src="/static/js/marketing.js"></script><script src="/static/js/chatbot.js"></script><script src="/static/js/talentc-ai.js"></script><script src="/static/js/articles.js"></script><script src="/static/js/news.js"></script>
+</body></html>
