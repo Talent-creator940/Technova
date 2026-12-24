@@ -1,0 +1,13 @@
+.shopBar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:800;cursor:pointer}.chip.sel{background:var(--navy);color:#fff}
+#cartDrawer{display:none;position:fixed;right:0;top:0;bottom:0;width:min(420px,100vw);background:#fff;z-index:200;padding:20px;overflow:auto;box-shadow:-20px 0 60px rgba(0,0,0,.25)}#cartDrawer.open{display:block}
+#exampleWindow{display:none;position:fixed;inset:0;z-index:90;overflow-y:auto;background:#fff}#exampleWindow.open{display:block}
+.miniNav{position:sticky;top:0;background:rgba(255,255,255,.97);padding:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid #e5e7eb;z-index:5}
+.miniSection{max-width:1180px;margin:auto;padding:36px 6%}
+#botBtn{position:fixed;right:16px;bottom:16px;z-index:95;width:62px;height:62px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;font-size:27px;cursor:pointer}
+#botBox{display:none;position:fixed;right:12px;bottom:86px;z-index:96;width:min(410px,calc(100vw - 24px));background:#fff;border-radius:22px;box-shadow:0 30px 70px rgba(0,0,0,.35);overflow:hidden;flex-direction:column}#botBox.open{display:flex}
+.botHead{background:linear-gradient(90deg,var(--navy),var(--teal));color:#fff;padding:14px;display:flex;justify-content:space-between}
+#botChat{padding:14px;background:#f8fafc;min-height:280px;max-height:55vh;overflow:auto}
+.bubble{max-width:90%;padding:11px 14px;border-radius:18px;margin:9px 0;line-height:1.55}.bubble.user{background:var(--teal);color:#fff;margin-left:auto}.bubble.ai{background:#fff;border:1px solid var(--line)}
+.pill{display:inline-block;padding:7px 12px;border-radius:999px;background:#eef2ff;border:1px solid #c7d2fe;font-weight:800;font-size:12px;margin:3px;cursor:pointer}
+.tcOverlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:300;place-items:center;padding:18px}.tcOverlay.open{display:grid}
+.tcPop{width:100%;max-width:640px;background:#fff;border-radius:24px;padding:24px;max-height:92vh;overflow:auto}
