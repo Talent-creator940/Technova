@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALENTC ENTERPRISE | Tinashe Chabwinja, Harare</title>
+<meta name="description" content="TALENTC ENTERPRISE, Harare. Websites, online shops, school systems, POS, cybersecurity, digital marketing, CV writing, smart business systems, domain and hosting by Tinashe Chabwinja. +263 777 647 498">
+<meta name="author" content="Tinashe Chabwinja">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main" id="mainHeader">
+<div class="logo">TALENTC ENTERPRISE</div>
+<div class="profileDrop" id="profileDrop">
+<button class="profileBtn" onclick="document.getElementById('profileDrop').classList.toggle('open')">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=200&q=80" alt="">Profile ▾</button>
+<div class="profileMenu">
+<div class="profileHead">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=300&q=80" alt="">
+<br><b>Tinashe Chabwinja</b><br><small>Software Developer, Harare<br>+263 777 647 498</small></div>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('catalog')">Example Websites</a>
+<a onclick="goSection('developerServices')">Developer Services</a>
+<a onclick="goSection('moreServices')">Security, Marketing & CV</a>
+<a onclick="goSection('hosting')">Domain & Hosting</a>
+<a onclick="showPage('pricing')">Pricing</a>
+<a onclick="showPage('contact')">Contact</a>
+<a onclick="showPage('about')">About Owner</a>
+<a onclick="goSection('cardMaker')">Business Card Maker</a>
+<a href="https://share.google/D2LPJY40Wa7iIGREp" target="_blank">Google Reviews</a>
+<a onclick="toggleHelp(true)">Help & Support</a>
+<a onclick="showPage('admin')">Admin</a>
+</div></div>
+</header>
+
+<main id="mainSite">
+<section id="home" class="page active hero">
+<div class="offer"><b>Business Website $120 negotiable</b> &nbsp;|&nbsp; Full Bundle $250<br><small style="color:#a8a29e">Deposit on EcoCash, balance when your website is live.</small></div>
+<p class="label">TALENTC ENTERPRISE - HARARE</p>
+<h1>Websites that bring customers.</h1>
+<p>Owner <b style="color:#fff">Tinashe Chabwinja</b>, full-stack developer. Websites, online shops, school systems, POS, cybersecurity, digital marketing and smart business systems.</p>
+<button class="btn gold" onclick="showPage('catalog')">View Example Websites</button>
+<a class="btn green" href="https://wa.me/263777647498?text=Hello%20Tinashe,%20I%20want%20a%20website">WhatsApp Order</a>
+<div class="grid">
+<div class="card"><h3>Google Reviews</h3><p>See TALENTC ENTERPRISE on Google.</p><a class="btn gold" target="_blank" href="https://share.google/D2LPJY40Wa7iIGREp">Read Reviews</a></div>
+<div class="card"><h3>EcoCash / USD</h3><p>Deposit first, balance on delivery. Domain in your name. Prices negotiable.</p></div>
+</div>
+<p class="label" style="margin-top:32px">POPULAR EXAMPLES</p>
+<h2>Tap one. It opens as <span>its own website.</span></h2>
+<div class="grid" id="homeGrid"></div>
+</section>
+
+<section id="about" class="page"><p class="label">OWNER</p><h2>About <span>Tinashe</span></h2>
+<div class="card"><img class="cover" style="height:260px" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="">
+<p><b style="color:#fff">Tinashe Chabwinja</b> owns TALENTC ENTERPRISE in Harare. Full-stack developer building websites and business systems with HTML, CSS, JavaScript, Python and databases.</p>
+<p>tinashechabwinja@gmail.com<br>+263 777 647 498</p>
+<a class="btn gold" href="https://share.google/D2LPJY40Wa7iIGREp" target="_blank">Google Profile</a></div></section>
+
+<section id="catalog" class="page"><p class="label">PORTFOLIO</p><h2>Example <span>Websites</span></h2>
+<p>Each example opens in a full window, like a separate website.</p>
+<input placeholder="Search salon, school, movie" oninput="filterCards(this.value)">
+<div class="grid" id="catalogGrid"></div></section>
+
+<section id="pricing" class="page"><p class="label">PRICING</p><h2>Price List <span>Zimbabwe</span></h2><div id="priceTable"></div>
+<div class="card" style="margin-top:16px"><h3>Quote Calculator</h3>
+<select id="qtype" onchange="calc()"><option value="50">Landing page $50</option><option value="120">Business website $120</option><option value="200">Online shop $200</option><option value="300">Movie / music platform $300</option><option value="350">School system $350</option></select>
+<label><input type="checkbox" id="qchat" style="width:auto;min-height:auto" onchange="calc()"> Add WhatsApp order chat +$80</label>
+<p class="price" id="qtotal">Total: $50</p><p class="neg">Negotiable, tell me your budget</p>
+<button class="btn green" onclick="wa('Hello Tinashe, my quote is $'+calc()+'. My budget is: ')">Send Quote on WhatsApp</button></div></section>
+
+<section id="admin" class="page"><h2>Admin</h2><div class="card">
+<input id="aName" placeholder="Product name"><input id="aPrice" placeholder="Price"><input id="aDesc" placeholder="Description">
+<button class="btn gold" onclick="addProduct()">Add Product</button><div class="grid" id="adminGrid"></div></div></section>
+
+<section id="contact" class="page"><p class="label">CONTACT</p><h2>Start your <span>project</span></h2><div class="card">
+<p>Tinashe Chabwinja<br>tinashechabwinja@gmail.com<br>+263 777 647 498<br>Harare, Zimbabwe</p>
+<input id="cname" placeholder="Your name"><input id="cwant" placeholder="Website or system you want">
+<button class="btn green" onclick="wa('Hello Tinashe, I am '+document.getElementById('cname').value+'. I want '+document.getElementById('cwant').value)">Send WhatsApp</button></div></section>
+
+<section class="block" id="types"></section>
+<section class="block" id="developerServices"></section>
+<section class="block" id="moreServices"></section>
+<section class="block" id="hosting"></section>
+<section class="block" id="reviewsFaq"></section>
+<section class="block" id="cardMaker"></section>
+<footer><b style="color:#fff">TALENTC ENTERPRISE</b><br>Tinashe Chabwinja, Harare<br>+263 777 647 498</footer>
+</main>
+
+<div id="exampleWindow"></div>
+
+<div class="helpBox" id="helpBox"><b>Help & Support</b><br><small style="color:#a8a29e">Prices, domain, hosting, security, marketing, CV, books</small>
+<div id="helpChat" style="height:200px;overflow:auto;margin:12px 0"><p>Mhoro. Ask price, hosting, cybersecurity, marketing, CV, books, meaning, quote, or who is / what is.</p></div>
+<input id="helpInput" placeholder="Type your question" onkeydown="if(event.key==='Enter')helpReply()">
+<button class="btn gold" onclick="helpReply()">Send</button>
+<button class="btn ghost" onclick="listenVoice()">Talk</button>
+<button class="btn ghost" onclick="voiceOn=!voiceOn;if(!voiceOn)speechSynthesis.cancel();toast(voiceOn?'Voice on':'Voice off')">Voice</button>
+<button class="btn ghost" onclick="toggleHelp()">Close</button></div>
+
+<div class="proBar" id="proBar">
+<a href="tel:+263777647498">Call</a>
+<a class="mainAction" href="https://wa.me/263777647498?text=Hello%20Tinashe,%20I%20want%20a%20website">WhatsApp Order</a>
+<a onclick="showPage('pricing')" style="color:#d4af37">Prices</a>
+</div>
+
+<div class="tcOverlay" id="tcOverlay"><div class="tcPop"><button class="tcClose" onclick="closePop()">✕</button><div id="tcPopBody"></div></div></div>
+
+<script src="app.js"></script>
+</body>
+  </html>
